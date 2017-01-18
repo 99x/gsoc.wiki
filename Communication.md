@@ -1,4 +1,4 @@
-The 99XT community is always accessible, with members and contributors all around the world.
+The 99X Technology community is always accessible, with members and contributors all around the world.
 
 In addition to getting help from mentors, students are free to use the communications channels below to make contact with us outside GitHub:
 
@@ -7,8 +7,6 @@ In addition to getting help from mentors, students are free to use the communica
 The most reliable way to get a question answered or to make an announcement is to post to the mailing list on Google Groups, here:
 
 https://groups.google.com/forum/#!forum/99xt
-
-### Slack
 
 ### Gitter
 
@@ -19,7 +17,7 @@ https://gitter.im/99xt/home
 
 ### Internet Relay Chat ( IRC )
 
-You can find 99XT on the freenode.net network in the #99xt channel.
+You can find 99XT on the freenode.net network in the `#99xt` channel.
 
 If you are unfamiliar with IRC and do not have a chat client installed and configured on your computer, try the Web Chat provided by freenode itself, here:
 
