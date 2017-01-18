@@ -21,10 +21,14 @@ Please provide the following in your project proposals this year:
   * Give a project overview.
   * Why is the project valuable?
   * What is your project objective?
-  * What are the specific deliverables?
+  * What are the specific deliverable?
 
 3. Your project roadmap, with estimated schedule.
   * What is the minimum you will accomplish?
   * What extra items do you hope to accomplish?
   * What is your timeline for the project?
     * What tasks will you finish each week?
+
+4. Your contributions for 99X Technolog.
+  * How active are you in the 99X Technology community (mail, chat, GitHub)?
+  * What are the projects of 99X Technology you have contributed to?
