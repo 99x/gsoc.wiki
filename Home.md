@@ -1,7 +1,7 @@
-![99X Technology](https://drive.google.com/file/d/0By3mkkj9kVGhYmhsX0JLYkxKWDA/view?usp=sharing)
+![99X Technology](https://cloud.githubusercontent.com/assets/2035004/22078262/7026afe8-dddd-11e6-8b0d-c899b8637685.png)
 
 Welcome to the GSoC wiki!
 * [Communication](https://github.com/99xt/GSoC/wiki/Communication) guideline
 * Read our [Proposal Guidelines](https://github.com/99xt/GSoC/wiki/ProposalGuidelines)
 
-![](https://drive.google.com/file/d/0By3mkkj9kVGhOVM4dHppS3gtM3M/view?usp=sharing)
+![](https://cloud.githubusercontent.com/assets/2035004/22078262/7026afe8-dddd-11e6-8b0d-c899b8637685.png)
