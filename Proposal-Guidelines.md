@@ -29,7 +29,7 @@ Please provide the following in your project proposals this year:
   * What is your timeline for the project?
     * What tasks will you finish each week?
 
-4. Your contributions for 99X Technolog.
+4. Your contributions for 99X Technology.
   * How active are you in the 99X Technology community (mail, chat, GitHub)?
   * What are the projects of 99X Technology you have contributed to?
 
