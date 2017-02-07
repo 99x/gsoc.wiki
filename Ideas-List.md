@@ -62,7 +62,7 @@ This is to come up with an application for Emotiv Insight device (https://www.em
 
 ## Make Ionic CLI to work with package.json instead of a separate configuration file.
 
-Gsoc cordova package.json
+### Gsoc cordova package.json
 Apache Cordova is an opensource mobile development framework that allows to use standard web technologies. However, the standard boilerplate code currently in use have several different configurations to code, build, ship, and run cross-platform applications loosing single source of truth principle from the architectural overview.
 * config.xml - contains dev-ops configurations, dependencies, platform configurations, and app configurations.
 * package.json - contains dev-ops configurations, dependencies and some platform configurations, and some app configurations.
