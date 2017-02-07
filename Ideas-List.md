@@ -6,7 +6,7 @@ Here is the list of ideas we have for GSoC 2017
 
 Description
 
-@kasunkv @rehrumesh @dilumn
+> **Mentors:** [@kasunkv](https://github.com/kasunkv) [@rehrumesh](https://github.com/rehrumesh) [@dilumn](https://github.com/dilumn)
 ***
 
 ## Extracting User Temporal Profiles from Location Based Social Networks 
@@ -15,49 +15,49 @@ Location Based Social Networks like Facebook, Twitter, Instagram generates lot o
 
 You need to develop a plugin / lightweight software product that can be easily integrated into existing software product that can provide recommendations based on social user’s temporal data.
 
-@samudrak @charithsoori @dilumn
+> **Mentors:** [@samudrak](https://github.com/samudrak) [@charithsoori](https://github.com/charithsoori) [@dilumn](https://github.com/dilumn)
 ***
 
 ## Interns Portal: Adding multi-tenancy
 
 Description
 
-@AshanFernando @mjzone
+> **Mentors:** [@AshanFernando](https://github.com/AshanFernando) [@mjzone](https://github.com/mjzone)
 ***
 
 ## Remote Hardware Policy SDK
 
 Description
 
-@sachithp  @charithsoori @dilumn
+> **Mentors:** [@sachithp](https://github.com/sachithp) [@charithsoori](https://github.com/charithsoori) [@dilumn](https://github.com/dilumn)
 ***
 
 ## Live instance for each PR (which can accommodate any web project) 
 
 Description
 
-@rehrumesh @AshanFernando
+> **Mentors:** [@rehrumesh](https://github.com/rehrumesh) [@AshanFernando](https://github.com/AshanFernando)
 ***
 
 ## Web Application for LogAnalysis Framework
 
 Log Analysis framework provides a platform to extract user interested domain specific information from unstructured log data and present the result in using real-time widgets in a dashboard consisted of graphs, charts, etc.. which help the users to easily comprehend the information. Currently we have built the log analysis framework. Student needs to implement a complete front-end to visualize the analysis.
 
-@dileepaj @mjzone
+> **Mentors:** [@dileepaj](https://github.com/dileepaj) [@mjzone](https://github.com/mjzone)
 ***
 
 ## Automatic Language Detection for LogAnalysis Framework
 
 Description
 
-@dileepaj @mjzone
+> **Mentors:** [@dileepaj](https://github.com/dileepaj) [@mjzone](https://github.com/mjzone)
 ***
 
 ## BrainWave analysis library
 
 This is to come up with an application for Emotiv Insight device (https://www.emotiv.com/insight) device to analyze brain waves and detect how much the brain likes a given taste of ice cream.
 
-@dileepaj @mjzone
+> **Mentors:** [@dileepaj](https://github.com/dileepaj) [@mjzone](https://github.com/mjzone)
 ***
 
 ## Make Ionic CLI to work with package.json instead of a separate configuration file.
@@ -74,14 +74,14 @@ https://cordova.apache.org/docs/en/latest/guide/overview/
 
 https://cordova.apache.org/docs/en/latest/guide/overview/
 
-@kosalanuwan @mjzone
+> **Mentors:** [@kosalanuwan](https://github.com/kosalanuwan) [@mjzone](https://github.com/mjzone)
 ***
 
 ## Socket Connection mediator
 
 Description
 
-@charithsoori @dilumn
+> **Mentors:** [@charithsoori](https://github.com/charithsoori) [@dilumn](https://github.com/dilumn)
 ***
 
 ## PaaS framework implementation  with Actor Model
@@ -90,4 +90,4 @@ Actor Model is using most of the time for concurrent processing. Rails or any ru
 
 The framework should have a mechanism to create, destroy new nodes based on the requirements. And nodes should be able to communicate between each other. Supervisor node should be notified when other nodes go down. A simple Ruby server should be able to deploy on top of the framework.
 
-@dilumn @AshanFernando
+> **Mentors:** [@dilumn](https://github.com/dilumn) [@AshanFernando](https://github.com/AshanFernando)
