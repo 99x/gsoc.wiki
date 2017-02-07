@@ -2,6 +2,10 @@ Here is the list of ideas we have for GSoC 2017
 
 
 ***
+## Protacter Starter: Full fledge dashboard with Firebase
+
+Description
+***
 
 ## Extracting User Temporal Profiles from Location Based Social Networks 
 
