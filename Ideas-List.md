@@ -5,6 +5,8 @@ Here is the list of ideas we have for GSoC 2017
 ## Protacter Starter: Full fledge dashboard with Firebase
 
 Description
+
+@kasunkv @rehrumesh @dilumn
 ***
 
 ## Extracting User Temporal Profiles from Location Based Social Networks 
@@ -13,6 +15,26 @@ Location Based Social Networks like Facebook, Twitter, Instagram generates lot o
 
 You need to develop a plugin / lightweight software product that can be easily integrated into existing software product that can provide recommendations based on social user’s temporal data.
 
-@Samudra @Soori @Dilum
+@samudrak @charithsoori @dilumn
+***
 
+## Interns Portal: Adding multi-tenancy
+
+Description
+
+@AshanFernando @mjzone
+***
+
+## Remote Hardware Policy SDK
+
+Description
+
+@sachithp  @charithsoori @dilumn
+***
+
+## Live instance for each PR (which can accommodate any web project) 
+
+Description
+
+@rehrumesh @AshanFernando
 ***
